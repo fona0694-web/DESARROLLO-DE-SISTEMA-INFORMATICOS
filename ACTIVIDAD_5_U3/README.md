@@ -31,6 +31,43 @@ Clases CSS disponibles:
 - prioridad-media: urgencia media.
 - prioridad-baja: urgencia baja.
 
+
+## Ejemplos de reutilización
+
+### Vinculación del archivo CSS
+
+```html
+<link rel="stylesheet" href="style.css">
+```
+
+### Botón primario
+
+```html
+<button class="btn btn-primario">Reportar rescate</button>
+```
+
+### Campo de texto
+
+```html
+<label for="nombre">Nombre:</label>
+<input type="text" id="nombre" class="campo">
+```
+
+### Tarjeta de información
+
+```html
+<div class="tarjeta">
+    <h3>Max</h3>
+    <p>Estado: Rescatado</p>
+</div>
+```
+
+### Indicador de prioridad
+
+```html
+<span class="badge prioridad-alta">Alta</span>
+```
+
 ## Diseño adaptable
 
 Se utilizan dimensiones porcentuales, unidades relativas
