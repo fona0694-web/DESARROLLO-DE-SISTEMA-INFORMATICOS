@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design System - Rescate Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sistema de Control de Rescate y Adopción Animal</h1>
+        <p>Biblioteca de componentes UI - Design System</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Botones</h2>
+            <button class="btn btn-primario">Reportar rescate</button>
+            <button class="btn btn-secundario">Consultar casos</button>
+            <button class="btn btn-peligro">Eliminar registro</button>
+        </section>
+
+        <section>
+            <h2>Campos de formulario</h2>
+            <label for="animal">Nombre del animal:</label>
+            <input type="text" id="animal" class="campo"
+            placeholder="Ingrese el nombre">
+
+            <label for="especie">Especie:</label>
+            <select id="especie" class="campo">
+                <option value="">Seleccione una especie</option>
+                <option value="perro">Perro</option>
+                <option value="gato">Gato</option>
+                <option value="otro">Otro</option>
+            </select>
+        </section>
+        <section>
+            <h2>Tarjetas de información</h2>
+            <div class="tarjeta">
+                <h3>Max</h3>
+                <p>Especie: Perro</p>
+                <p>Ubicación: Quevedo</p>
+                <p>Estado: Rescatado</p>
+                <button class="btn btn-primario">Ver detalles</button>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Luna</h3>
+                <p>Especie: Gato</p>
+                <p>Ubicación: Valencia</p>
+                <p>Estado: En adopción</p>
+                <button class="btn btn-primario">Ver detalles</button>
+            </div>
+        </section>
+        <section>
+            <h2>Indicadores de prioridad</h2>
+            <span class="badge prioridad-alta">Alta</span>
+            <span class="badge prioridad-media">Media</span>
+            <span class="badge prioridad-baja">Baja</span>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desarrollo de Sistemas Informáticos - UTM</p>
+    </footer>
+
+</body>
+</html>
